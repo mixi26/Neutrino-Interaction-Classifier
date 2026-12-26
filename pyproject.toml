@@ -1,0 +1,21 @@
+[project]
+name = "neutrino-classifier"
+version = "1.0.0"
+description = "CNN classification of simulated neutrino interactions in a NOvA-like detector"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "h5py",
+    "jupyterlab",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "tensorflow",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff.format]
+quote-style = "preserve"
