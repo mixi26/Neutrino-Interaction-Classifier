@@ -39,11 +39,10 @@ Needs [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
-uv run python download_data.py   # about 75 MB
 uv run jupyter lab neutrino_classifier.ipynb
 ```
 
-If you already have the data, set `NOVA_DATA` to its folder and skip the download. Training all 18 networks takes about an hour on two CPU cores.
+The data came from a UCL course and is no longer online, so it is not included. The notebook is saved with all its outputs, so you can read the full results without running anything. If you do have the data, put the `.h5` files in `data/nova/` first. Training all 18 networks takes about an hour on two CPU cores.
 
 ## Limitations
 
