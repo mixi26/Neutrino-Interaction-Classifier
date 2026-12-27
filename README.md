@@ -23,7 +23,7 @@ Selecting events with the final model raises purity from 88.4% to 98.8% on this 
 
 ## What I learned
 
-**1. A bug that looked like overfitting.** In the first version, training accuracy rose while validation accuracy bounced around, often at 50%. The network was failing on its own *training* images too, as soon as it was in prediction mode. The inputs were so small (variance about 4 × 10⁻⁶) that batch normalisation's safety constant (10⁻³) swamped them. Using log brightness and faster-updating running averages fixed it.
+**1. A bug that looked like overfitting.** In the first version, training accuracy rose while validation accuracy bounced around, often at 50%. The network was erratic on its own training images too, whenever it was in prediction mode. The inputs were so small (variance about 4 × 10⁻⁶) that batch normalisation's safety constant (10⁻³) swamped them. Using log brightness and faster-updating running averages fixed it.
 
 ![Before and after the fix](figures/fix.png)
 
