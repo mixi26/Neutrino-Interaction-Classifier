@@ -132,33 +132,33 @@
  "broken": [
   {
    "epoch": 1,
-   "while training": 0.744479238986969,
-   "same images, prediction mode": 0.4823,
-   "validation": 0.48566525338178884
+   "while training": 0.7442013025283813,
+   "same images, prediction mode": 0.4773,
+   "validation": 0.4795073692711488
   },
   {
    "epoch": 2,
-   "while training": 0.7980696558952332,
-   "same images, prediction mode": 0.5374,
-   "validation": 0.5399757722592369
+   "while training": 0.7991308569908142,
+   "same images, prediction mode": 0.4955,
+   "validation": 0.5007066424389259
   },
   {
    "epoch": 3,
-   "while training": 0.8135833144187927,
-   "same images, prediction mode": 0.7017,
-   "validation": 0.7091661619220674
+   "while training": 0.81509929895401,
+   "same images, prediction mode": 0.6984,
+   "validation": 0.6913991520290733
   },
   {
    "epoch": 4,
-   "while training": 0.8225781917572021,
-   "same images, prediction mode": 0.603,
-   "validation": 0.6060973147587321
+   "while training": 0.8230329751968384,
+   "same images, prediction mode": 0.4955,
+   "validation": 0.5002018978396932
   },
   {
    "epoch": 5,
-   "while training": 0.8263429403305054,
-   "same images, prediction mode": 0.7068,
-   "validation": 0.7003836058954169
+   "while training": 0.8280104994773865,
+   "same images, prediction mode": 0.821,
+   "validation": 0.8111245709670907
   }
  ]
 }
