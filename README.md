@@ -35,14 +35,14 @@ Selecting events with the final model raises purity from 88.4% to 98.8% on this 
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/).
+With [uv](https://docs.astral.sh/uv/):
 
 ```bash
 uv sync
 uv run jupyter lab neutrino_classifier.ipynb
 ```
 
-The data came from a UCL course and is no longer online, so it is not included. The notebook is saved with all its outputs, so you can read the full results without running anything. If you do have the data, put the `.h5` files in `data/nova/` first. Training all 18 networks takes about an hour on two CPU cores.
+The data came from a UCL course and is no longer online, so it is not included. The notebook is saved with all its outputs, so you can read the full results without running anything. If you do have the data, put the `.h5` files in `data/nova/` first
 
 ## Limitations
 
@@ -50,6 +50,6 @@ This is simulation only, and purity depends on the mix of events in this sample.
 
 ## Background
 
-This began as coursework for PHAS0056 Practical Machine Learning for Physicists at UCL (2025), with data provided by the module. I rebuilt it in December 2026 to find out why the original did not work.
+This began as coursework for PHAS0056 Practical Machine Learning for Physicists at UCL (2025), with data provided by the module. I rebuilt it in December 2026 to find out why the original did not fully work as I had intended, and to further push what I could do with my model.
 
 Reference: A. Aurisano et al., *A convolutional neural network neutrino event classifier*, JINST 11 (2016) P09001.
