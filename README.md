@@ -1,4 +1,4 @@
-# Neutrino interaction classifier
+# Neutrino Interaction Classifier
 
 Picking out muon-neutrino charged-current (ν<sub>μ</sub> CC) events from two 100 × 80 pixel views of simulated interactions in a [NOvA](https://novaexperiment.fnal.gov/)-like detector.
 
